@@ -1,0 +1,4 @@
+# Keep shell scripts LF so a CRLF checkout on Windows doesn't break bash.
+*.sh text eol=lf
+# PowerShell scripts are fine as CRLF on Windows.
+*.ps1 text eol=crlf
